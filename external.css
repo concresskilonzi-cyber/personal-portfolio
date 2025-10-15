@@ -1,0 +1,109 @@
+body{
+    font-family: sans-serif;
+    margin: 0;
+    background-color: wheat;
+}
+header{
+    background-color: white;
+    text-align: center;
+    padding: 30px;
+}
+nav ul{
+    list-style-type: none;
+}
+nav li{
+    display: inline-block;
+    margin: 0px 10px;
+}
+nav a{
+    color: aqua;
+    text-decoration: none;
+    padding: 10px 20px;
+}
+nav a:hover{
+    background-color: hotpink;
+    border-radius: 5px;
+}
+main{
+    padding: 20px;
+}
+#profile{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+#about{
+    background-color: deepskyblue;
+    padding: 20px;
+    border: white 5px;
+    border-radius: 9px;
+    box-shadow: 0 0 5px aqua;
+}
+#project-container{
+    display: flex;
+    gap: 15px;
+
+}
+.projo {
+    background-color: white;
+    padding: 15px;
+    border: bisque 2px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px blueviolet;
+    text-align: center;
+}
+    h3{
+        color: brown;
+    }
+    footer{
+        background-color: grey;
+        text-align: center;
+        color: white;
+        padding: 15px;
+        margin-top: 20px;
+    }
+    #contact{
+    background-color: white;
+    padding: 20px;
+    border: white 5px;
+    border-radius: 9px;
+    box-shadow: 0 0 5px aqua;
+    }
+    .contact-form{
+        display: flex;
+        flex-direction: column;
+        max-width: 500px;
+        margin: 0 auto;
+        gap: 10px;
+    }
+    .contact-form label{
+        font-weight: bold;
+        color:aqua ;
+    }
+    .contact-form input,
+    .contact-form textarea{
+        width: 100%;
+        border: 1px solid lightcoral;
+        border-radius: 5px;
+    }
+    .contact-form button{
+        background-color: blueviolet;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        padding: 12px;
+        font-size: larger;
+        cursor: pointer;
+    }
+    .contact-form button:hover{
+        background-color: yellow;
+    }
+    #skills{
+          background-color: wheat;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        padding: 12px;
+        font-size: larger;
+        cursor: pointer;
+    }
