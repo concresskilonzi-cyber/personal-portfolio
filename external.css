@@ -21,7 +21,7 @@ nav a{
     padding: 10px 20px;
 }
 nav a:hover{
-    background-color: hotpink;
+    background-color: aqua;
     border-radius: 5px;
 }
 main{
@@ -33,7 +33,7 @@ main{
     border-radius: 50%;
 }
 #about{
-    background-color: deepskyblue;
+    background-color: aqua;
     padding: 20px;
     border: white 5px;
     border-radius: 9px;
@@ -45,15 +45,15 @@ main{
 
 }
 .projo {
-    background-color: white;
+    background-color:aqua;
     padding: 15px;
-    border: bisque 2px;
+    border: aqua 2px;
     border-radius: 8px;
-    box-shadow: 0 0 5px blueviolet;
+    box-shadow: 0 0 5px aqua;
     text-align: center;
 }
     h3{
-        color: brown;
+        color: blue;
     }
     footer{
         background-color: grey;
@@ -99,7 +99,7 @@ main{
         background-color: yellow;
     }
     #skills{
-          background-color: wheat;
+          background-color: mediumblue;
         color: white;
         border: none;
         border-radius: 8px;
@@ -107,3 +107,17 @@ main{
         font-size: larger;
         cursor: pointer;
     }
+  /*  responsive */
+@media(max-width: 768px){
+
+    body{
+        background-color: chocolate;
+    }
+    nav li{
+        display: block;
+        margin: 15px 0;
+    }
+    #project-container{
+        flex-direction: column;
+    }
+}
